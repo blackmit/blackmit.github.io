@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Mitchell Black"
   avatar           : "mitchell_black.png"
-  bio              : "Postdoc at University of California San Diego"
-  location         : "Corvallis, Oregon"
+  bio              : "ML at Xanadu"
+  location         : "Toronto, ON"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=lTDPfD0AAAAJ&hl=en&oi=ao"
-  email            : "m4black@ucsd.edu"
+  email            : "mitchell.black.research@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
